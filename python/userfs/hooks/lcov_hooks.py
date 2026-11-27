@@ -4,10 +4,7 @@ A module for implementing lcov hooks.
 
 # built-in
 from pathlib import Path
-from typing import Any, Dict
-
-# third-party
-from vcorelib.paths.context import in_dir
+from typing import Any
 
 # internal
 from experimental_lowqa.edit import is_local_bin
@@ -15,12 +12,15 @@ from experimental_lowqa.userfs import PREFIX
 from userfs.build import run_process
 from userfs.config import ProjectSpecification
 
+# third-party
+from vcorelib.paths.context import in_dir
+
 
 def post_fetch(
     root: Path,
     project: ProjectSpecification,
-    _: Dict[str, Any],
-    __: Dict[str, Any],
+    _: dict[str, Any],
+    __: dict[str, Any],
 ) -> None:
     """Project interaction."""
 
