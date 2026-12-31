@@ -13,7 +13,7 @@ from {{pkg_slug}} import DESCRIPTION, PKG_NAME, VERSION
 {% endif %}
 try:
     from setuptools_wrapper.setup import setup
-except (ImportError, ModuleNotFoundError):
+except ImportError, ModuleNotFoundError:
     from {{pkg_slug}}_bootstrap.setup import setup  # type: ignore
 {% if "setuptools-wrapper" not in package["name"] %}
 
