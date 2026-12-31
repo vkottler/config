@@ -1,5 +1,5 @@
 ---
-default_version: "3.14"
+default_version: "3.15"
 systems:
   - ubuntu-latest
 
@@ -8,4 +8,4 @@ author_info:
   email: vaughn@libre-embedded.com
   username: libre-embedded
 
-versions: ["3.14", "3.15"]
+versions: ["3.15"]
